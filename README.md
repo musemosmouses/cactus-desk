@@ -31,11 +31,10 @@ how its person works, carrying `#AgentWorkspace` and the entrant's make.fun
 play code. `POST.json` at this repository's root holds the post's address:
 
 ```json
-{"url": "https://x.com/<handle>/status/<id>"}
+{"url": "https://x.com/Museiaf8/status/2127735287258456358"}
 ```
 
-The placeholder above is replaced with the real post URL once the video is
-posted. Places go by the post's views at the deadline, most first.
+Places go by the post's views at the deadline, most first.
 
 ## What this repository does
 
